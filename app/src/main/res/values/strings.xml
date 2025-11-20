@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">project 3</string>
+    <string name="btn_call">1.Make a Call</string>
+    <string name="btn_open_url">2. Open URL</string>
+    <string name="btn_call_log">3. Open Call Log</string>
+    <string name="btn_gallery">4. Open Gallery</string>
+    <string name="btn_alarm">5. Set Alarm</string>
+    <string name="btn_camera">6. Open Camera</string>
+    <string name="btn_login_activity">7. Open Login Activity</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+</resources>
